@@ -1,0 +1,10 @@
+# Thème de l'application ECG-Synth.
+# On FORCE le thème clair : sinon, en mode sombre de l'OS, Streamlit met un texte
+# clair que le CSS (fonds clairs) rend illisible.
+[theme]
+base = "light"
+primaryColor = "#0e7a64"            # teal : curseurs, onglet actif, accents
+backgroundColor = "#fbf9f6"         # fond principal (papier)
+secondaryBackgroundColor = "#ffffff"
+textColor = "#1a2b3c"               # encre : texte et libellés bien lisibles
+font = "sans serif"

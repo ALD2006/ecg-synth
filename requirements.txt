@@ -1,0 +1,12 @@
+# Streamlit Community Cloud : on force la roue CPU de PyTorch
+# (sinon pip tire l'énorme paquet CUDA, trop lourd pour le build).
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+numpy
+scipy
+wfdb
+torch
+scikit-learn
+streamlit
+matplotlib
+plotly

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Livrables bureautiques (non nécessaires au déploiement de l'app)
+livrables/
+~$*
+
+# NB : ai/vae.pt et data/*.npy SONT versionnés ici —
+# l'application Streamlit en a besoin au moment de l'exécution.

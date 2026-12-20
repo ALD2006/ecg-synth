@@ -1,0 +1,12 @@
+=== MÉTRIQUES (classe rare, généré vs réel) ===
+  FID (bas=mieux): 6.2964
+  Discriminabilité SVM (~0.5=mieux): 0.999
+  Diversité (ratio ~1=mieux): 0.549
+
+=== TSTR — F1 de la classe rare (test toujours sur du réel) ===
+   rares réels |  A réel | B synth | C augmenté | gain C-A
+            10 |   0.770 |   0.587 |      0.844 |   +0.074
+            20 |   0.874 |   0.568 |      0.915 |   +0.041
+            50 |   0.877 |   0.570 |      0.899 |   +0.022
+           100 |   0.914 |   0.573 |      0.922 |   +0.008
+          tout |   0.951 |   0.570 |      0.951 |   +0.000
